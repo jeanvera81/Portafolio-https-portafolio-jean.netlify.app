@@ -1,0 +1,155 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Orbitron', sans-serif;
+    color: #fff;
+    text-align: center;
+
+    /* 🔥 FONDO */
+    background: linear-gradient(rgba(0,0,30,0.7), rgba(0,0,0,0.9)),
+                url("fondo.webp");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    /* IMPORTANTE PARA CELULAR */
+    background-attachment: scroll;
+}
+
+/* HEADER */
+header {
+    padding: 20px;
+}
+
+header h1 {
+    font-size: 2rem;
+}
+
+header p {
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+/* NAV */
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 10px 0;
+}
+
+nav a {
+    margin: 8px;
+    color: #0ff;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #fff;
+    text-shadow: 0 0 10px #0ff;
+}
+
+/* HERO */
+.hero {
+    padding: 30px 15px;
+    background: rgba(0,0,0,0.5);
+}
+
+/* GENEROS */
+.genres {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 10px;
+}
+
+/* CARDS */
+.card {
+    background: rgba(0,0,0,0.7);
+    margin: 10px;
+    padding: 15px;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 300px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #0ff;
+}
+
+/* VIDEO */
+.video-player {
+    width: 95%;
+    max-width: 100%;
+    margin: 20px auto;
+    display: block;
+    border-radius: 10px;
+}
+
+/* CONTACTO */
+#contacto a {
+    color: #0ff;
+    text-decoration: none;
+}
+
+#contacto a:hover {
+    text-shadow: 0 0 10px #0ff;
+}
+
+/* FOOTER */
+footer {
+    padding: 15px;
+    background: rgba(0,0,0,0.7);
+    font-size: 12px;
+}
+
+/* 🔥 EFECTO TITULO (NEON + PARPADEO) */
+.glitch {
+    font-size: 2.5rem;
+    color: #0ff;
+    animation: flicker 2s infinite;
+}
+
+/* ANIMACION PARPADEO */
+@keyframes flicker {
+    0%   { opacity: 1; text-shadow: 0 0 5px #0ff, 0 0 10px #0ff; }
+    10%  { opacity: 0.3; text-shadow: none; }
+    20%  { opacity: 1; text-shadow: 0 0 15px #0ff; }
+    30%  { opacity: 0.1; text-shadow: none; }
+    40%  { opacity: 1; text-shadow: 0 0 20px #0ff; }
+    60%  { opacity: 0.5; text-shadow: 0 0 5px #0ff; }
+    70%  { opacity: 1; text-shadow: 0 0 25px #0ff; }
+    80%  { opacity: 0.2; text-shadow: none; }
+    100% { opacity: 1; text-shadow: 0 0 10px #0ff; }
+}
+
+/* 📱 TABLET Y PC */
+@media (min-width: 768px) {
+
+    header h1 {
+        font-size: 3rem;
+    }
+
+    nav a {
+        font-size: 16px;
+    }
+
+    .card {
+        width: 250px;
+    }
+
+    .video-player {
+        max-width: 800px;
+    }
+}
